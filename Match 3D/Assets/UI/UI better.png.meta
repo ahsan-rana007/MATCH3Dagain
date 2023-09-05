@@ -1,0 +1,865 @@
+fileFormatVersion: 2
+guid: cf371a04d63731e439f8078e93533a80
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7267087897821177655
+    second: UI better_0
+  - first:
+      213: -1434489687687713101
+    second: UI better_1
+  - first:
+      213: 8794864055390666287
+    second: UI better_2
+  - first:
+      213: 3393072204827111763
+    second: UI better_3
+  - first:
+      213: 4909053427170171954
+    second: UI better_4
+  - first:
+      213: 8989610959046085769
+    second: UI better_5
+  - first:
+      213: 6643197666835553964
+    second: UI better_6
+  - first:
+      213: -6600762306330860196
+    second: UI better_7
+  - first:
+      213: 4728941180990559406
+    second: UI better_8
+  - first:
+      213: 5676425423086637374
+    second: UI better_9
+  - first:
+      213: -2586192399336578451
+    second: UI better_10
+  - first:
+      213: 5414881801043857749
+    second: UI better_11
+  - first:
+      213: 8544324861222198473
+    second: UI better_12
+  - first:
+      213: -3989845236865253898
+    second: UI better_13
+  - first:
+      213: 2940281816484775421
+    second: UI better_14
+  - first:
+      213: -3210848865260659955
+    second: UI better_15
+  - first:
+      213: -4973131559464312689
+    second: UI better_16
+  - first:
+      213: -4423562188442483048
+    second: UI better_17
+  - first:
+      213: 7200297114616663437
+    second: UI better_18
+  - first:
+      213: 6291394182712870126
+    second: UI better_19
+  - first:
+      213: -6232015582494826462
+    second: UI better_20
+  - first:
+      213: -913477158291815594
+    second: UI better_21
+  - first:
+      213: 6805105368163959036
+    second: UI better_22
+  - first:
+      213: 4445608201667375789
+    second: UI better_23
+  - first:
+      213: 3885363784505991555
+    second: UI better_24
+  - first:
+      213: 8288550863388456471
+    second: UI better_25
+  - first:
+      213: -6102574825867477798
+    second: UI better_26
+  - first:
+      213: 6778535322561335682
+    second: UI better_27
+  - first:
+      213: 5424461147323605961
+    second: UI better_28
+  - first:
+      213: -6637204115838869320
+    second: UI better_29
+  - first:
+      213: 2325652273894966381
+    second: UI better_30
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: UI better_0
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 1789
+        width: 189
+        height: 189
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 737eb2db0f1e9d460800000000000000
+      internalID: 7267087897821177655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI better_1
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 1789
+        width: 189
+        height: 188
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3bea963ba3ba71ce0800000000000000
+      internalID: -1434489687687713101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI better_2
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 1783
+        width: 195
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2e796dd242ad0a70800000000000000
+      internalID: 8794864055390666287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI better_3
+      rect:
+        serializedVersion: 2
+        x: 755
+        y: 1842
+        width: 184
+        height: 115
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 351b8f9613d961f20800000000000000
+      internalID: 3393072204827111763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI better_4
+      rect:
+        serializedVersion: 2
+        x: 1213
+        y: 1136
+        width: 792
+        height: 867
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23c54ed2516702440800000000000000
+      internalID: 4909053427170171954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI better_5
+      rect:
+        serializedVersion: 2
+        x: 1370
+        y: 879
+        width: 604
+        height: 215
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98c86eac98381cc70800000000000000
+      internalID: 8989610959046085769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI better_6
+      rect:
+        serializedVersion: 2
+        x: 1346
+        y: 502
+        width: 652
+        height: 338
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: caedf60b411613c50800000000000000
+      internalID: 6643197666835553964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI better_7
+      rect:
+        serializedVersion: 2
+        x: 1511
+        y: 271
+        width: 494
+        height: 178
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c556c5c97a16564a0800000000000000
+      internalID: -6600762306330860196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI better_8
+      rect:
+        serializedVersion: 2
+        x: 1671
+        y: 91
+        width: 308
+        height: 127
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea498a8f2f290a140800000000000000
+      internalID: 4728941180990559406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI better_9
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 1252
+        width: 308
+        height: 127
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e315319e8d6b6ce40800000000000000
+      internalID: 5676425423086637374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI better_10
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1099
+        width: 281
+        height: 109
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d626abc07bffb1cd0800000000000000
+      internalID: -2586192399336578451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI better_11
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 592
+        width: 532
+        height: 470
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55152fb0f46852b40800000000000000
+      internalID: 5414881801043857749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI better_12
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 1646
+        width: 94
+        height: 94
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9cc10b6013a839670800000000000000
+      internalID: 8544324861222198473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI better_13
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 1661
+        width: 88
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6fdbcdb65e831a8c0800000000000000
+      internalID: -3989845236865253898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI better_14
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 1653
+        width: 89
+        height: 89
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df58d1bdbbafdc820800000000000000
+      internalID: 2940281816484775421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI better_15
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 1656
+        width: 74
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0b1ca608f5c073d0800000000000000
+      internalID: -3210848865260659955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI better_16
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 1648
+        width: 113
+        height: 97
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8068d80233ebfab0800000000000000
+      internalID: -4973131559464312689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI better_17
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 1656
+        width: 73
+        height: 87
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 896490c60a95c92c0800000000000000
+      internalID: -4423562188442483048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI better_18
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 1670
+        width: 43
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8d0ff1b3189ce360800000000000000
+      internalID: 7200297114616663437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI better_19
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 1676
+        width: 54
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee44f8a0da58f4750800000000000000
+      internalID: 6291394182712870126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI better_20
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 1458
+        width: 157
+        height: 138
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22062baa8de6389a0800000000000000
+      internalID: -6232015582494826462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI better_21
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 1488
+        width: 100
+        height: 95
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65345954d5da253f0800000000000000
+      internalID: -913477158291815594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI better_22
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 1512
+        width: 48
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf044800747907e50800000000000000
+      internalID: 6805105368163959036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI better_23
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 1500
+        width: 78
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da272f60b19f1bd30800000000000000
+      internalID: 4445608201667375789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI better_24
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 1479
+        width: 128
+        height: 123
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 381a5a6c6c59be530800000000000000
+      internalID: 3885363784505991555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI better_25
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 1281
+        width: 134
+        height: 127
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 716b60b7819d60370800000000000000
+      internalID: 8288550863388456471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI better_26
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 1260
+        width: 168
+        height: 123
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: adc7de8578c4f4ba0800000000000000
+      internalID: -6102574825867477798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI better_27
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 1282
+        width: 110
+        height: 122
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 281d4be26f1321e50800000000000000
+      internalID: 6778535322561335682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI better_28
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 1279
+        width: 116
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c3a1286cae874b40800000000000000
+      internalID: 5424461147323605961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI better_29
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 1066
+        width: 6
+        height: 170
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b0e9a5a50ae3e3a0800000000000000
+      internalID: -6637204115838869320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI better_30
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 1198
+        width: 508
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d64c698db60664020800000000000000
+      internalID: 2325652273894966381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: a085bfa715ff7fb4eb61c10e345d72f4
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

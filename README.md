@@ -1,5 +1,7 @@
 # 🧩 Match 3D
 
+▶️ **[Play the WebGL demo](https://ahsan-rana007.github.io/MATCH3Dagain/)**
+
 A 3D match-3 puzzle game built in Unity with C#.
 Find and match identical objects to clear the board.
 
